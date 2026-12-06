@@ -1,0 +1,5 @@
+html, body, #root { min-height: 100%; margin: 0; }
+body { min-width: 320px; }
+button { -webkit-tap-highlight-color: transparent; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
